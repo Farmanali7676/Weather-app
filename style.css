@@ -1,0 +1,43 @@
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  height: 100vh;
+  background-color: rgb(129, 166, 198);
+  
+}
+
+
+.card{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(170, 205, 220);
+  border-radius: 10px;
+  padding:10px 10px;
+  
+  
+}
+
+ #city-input{
+  border-radius: 15px;
+  padding: 10px 10px;
+  margin: 10px 10px;
+  
+}
+
+#search-btn{
+  border-radius: 15px;
+  border-width: 1px;
+  padding:5px 10px;
+  background-color: rgb(243, 227, 208);
+  
+  cursor: pointer;
+  box-shadow: 5px 8px 10px rgba(0,0,0,0.2);
+}
+
+.hidden{
+  display: none;
+}
