@@ -16,5 +16,6 @@ searchButton.addEventListener('click',()=>{
     
     
   })
+cityName.value='';
 
 });
