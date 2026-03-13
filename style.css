@@ -2,7 +2,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  
+  flex-direction: column;
   height: 100vh;
   background-color: rgb(129, 166, 198);
   
@@ -16,7 +16,7 @@
   align-items: center;
   background-color: rgb(170, 205, 220);
   border-radius: 10px;
-  padding:10px 10px;
+  padding:20px 40px;
   
   
 }
@@ -33,7 +33,7 @@
   border-width: 1px;
   padding:5px 10px;
   background-color: rgb(243, 227, 208);
-  
+  margin-bottom : 10px;
   cursor: pointer;
   box-shadow: 5px 8px 10px rgba(0,0,0,0.2);
 }
